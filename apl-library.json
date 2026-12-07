@@ -1,0 +1,20 @@
+{
+  "name": "uma_sdk",
+  "package": "uma-sdk",
+  "version": "1.0.0",
+  "title": "مكتبة uma_sdk — مكتبة uma للغة APL للغة APL",
+  "description": "مكتبة uma للغة APL. كلمات عربية للغة APL تلف حزمة uma.",
+  "entry": "uma_sdk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "uma-sdk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "uma_sdk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-uma_sdk"
+}
